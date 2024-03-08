@@ -1,0 +1,3 @@
+## [What is Metasploit?](https://www.csoonline.com/article/3379117/what-is-metasploit-and-how-to-use-this-popular-hacking-tool.html)
+
+- Imagine you have a toolbox that helps you fix and improve the security of your home. This toolbox has all sorts of tools: some for checking locks on your doors and windows, others for inspecting the strength of your walls, and even gadgets that simulate how a burglar might try to break in. By using these tools, you can figure out where your home might be vulnerable to intruders and then work to make those areas safer.
